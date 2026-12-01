@@ -11,6 +11,15 @@
   <meta name="description" content="Community campaign to stop construction waste from polluting St. Albert wetlands, natural areas, and our neighbourhoods. Share photos, get updates, and take action." />
   <link rel="canonical" href="https://www.donttrashstalbert.com/" />
   <link rel="stylesheet" href="styles.css" />
+  <style>
+    #evidence-gallery .photo-gallery-item img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: contain;
+      background: #f1f5f9;
+    }
+  </style>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Don't Trash St. Albert: Keep construction waste out of wetlands, natural areas, and our neighbourhoods" />
   <meta property="og:description" content="Community campaign to stop construction waste from polluting St. Albert wetlands, natural areas, and our neighbourhoods. Share photos, get updates, and take action." />
@@ -82,7 +91,7 @@
 
       <div class="highlight">
         <h2 style="margin-top:0; margin-bottom:16px; text-align:center">Where things stand in 2026</h2>
-        <p><strong>The rules changed. The mess didn’t.</strong> After more than a year of resident pressure, City Council strengthened St. Albert’s construction-waste rules in April 2026, and in July 2026 voted 6–1 to require builders to file a plan for managing construction debris. That is real progress, and it happened because residents spoke up.</p>
+        <p><strong>The rules changed. The mess didn’t.</strong> After more than a year of resident pressure, City Council strengthened St. Albert’s construction-waste rules in April 2026, and in July 2026 voted 6–1 to require developers to submit construction debris management plans through new development agreements. That is real progress, and it happened because residents spoke up.</p>
         <p>But walk the ponds and forests today and the same problem is still there: garbage blowing into our wetlands and natural areas, and dumpsters left uncovered and overflowing. Residents keep filing new reports through the City’s Spruce It Up app. <strong>The job isn’t done until the mess actually stops, and until it’s builders and developers, not taxpayers, doing the cleanup.</strong></p>
         <p class="take-action-wrap" style="margin-bottom:0"><a class="take-action-button" href="#send-letter">Tell Council to finish the job</a></p>
       </div>
@@ -136,7 +145,35 @@
       </div>
       -->
 
-      <div class="photo-gallery-grid">
+      <div class="photo-gallery-grid" id="evidence-gallery">
+        <div class="photo-gallery-item">
+          <img src="images/dts-riverside-ducks-july-2026.jpg" alt="Ducks feeding among construction debris, Riverside, July 2026" loading="lazy">
+          <div class="photo-gallery-caption">
+            <p class="photo-location">Ducks feeding among construction debris</p>
+            <p class="photo-date">Riverside, July 2026</p>
+          </div>
+        </div>
+        <div class="photo-gallery-item">
+          <img src="images/dts-white-spruce-garbage-october-2026.jpg" alt="Garbage in the trees and pond, White Spruce Forest, October 2026" loading="lazy">
+          <div class="photo-gallery-caption">
+            <p class="photo-location">Garbage in the trees and pond</p>
+            <p class="photo-date">White Spruce Forest, October 2026</p>
+          </div>
+        </div>
+        <div class="photo-gallery-item">
+          <img src="images/dts-nouveau-pond-september-2026.jpg" alt="Construction debris beside the pond, Nouveau, September 2026" loading="lazy">
+          <div class="photo-gallery-caption">
+            <p class="photo-location">Construction debris beside the pond</p>
+            <p class="photo-date">Nouveau, September 2026</p>
+          </div>
+        </div>
+        <div class="photo-gallery-item">
+          <img src="images/dts-erin-ridge-north-july-2026.jpg" alt="Plastic and insulation in a natural area, Erin Ridge North, July 2026" loading="lazy">
+          <div class="photo-gallery-caption">
+            <p class="photo-location">Plastic and insulation in a natural area</p>
+            <p class="photo-date">Erin Ridge North, July 2026</p>
+          </div>
+        </div>
         <div class="photo-gallery-item">
           <img src="images/riverside-plastic-trees-october-2025.jpeg" alt="Plastic caught in trees, Riverside">
           <div class="photo-gallery-caption">
@@ -163,13 +200,6 @@
           <div class="photo-gallery-caption">
             <p class="photo-location">Large plastic sheet</p>
             <p class="photo-date">White Spruce Forest, October 2025</p>
-          </div>
-        </div>
-        <div class="photo-gallery-item">
-          <img src="images/erin-ridge-north-homewrap2-september-2025.jpeg" alt="Homewrap next to pond, Erin Ridge North">
-          <div class="photo-gallery-caption">
-            <p class="photo-location">Large piece of home wrap next to pond</p>
-            <p class="photo-date">Erin Ridge North, September 2025</p>
           </div>
         </div>
         <div class="photo-gallery-item">
@@ -361,12 +391,20 @@
 
       <div class="letter-preview" id="letterPreview" contenteditable="true" role="textbox" aria-label="Editable letter to City Council" aria-multiline="true">
         <p>Dear Mayor and Councillors,</p>
-        <p>I’m writing because construction waste is still ending up in our wetlands, ponds, forests, and neighbourhoods. I keep seeing garbage in the same places, and dumpsters left uncovered and overflowing. This is not acceptable.</p>
+        <p>I’m writing because construction waste is still ending up in our wetlands, ponds, forests, and neighbourhoods. This is not acceptable.</p>
         <p>It also shouldn’t be the taxpayers’ problem to fix. It isn’t right that public works crews spend days hauling garbage out of our ponds, and that enforcement staff spend weeks chasing builders, to clean up what is a private mess. If a company profits from building here, it can clean up after itself.</p>
         <p>Please put real accountability in place: expect developers to be proactive and hold their own builders to a clean site, and have the City collect security up front, a strong agreement it can actually draw on, so that when a site is a mess we can clean it up right away instead of waiting weeks. Our parks are not job-site dumpsters. A good neighbour cleans up their own mess.</p>
         <p>Please keep pushing until this is actually resolved.</p>
         <p>Thank you,</p>
         <p id="signatureLine">[Your name]</p>
+      </div>
+
+      <div style="margin:16px 0;">
+        <label for="copyCampaignField" style="display:flex; align-items:flex-start; gap:8px; padding:6px 0; font-size:15px; line-height:1.5; cursor:pointer;">
+          <input id="copyCampaignField" type="checkbox" aria-describedby="campaignCopyHelp" style="width:18px; height:18px; margin:2px 0 0; flex:0 0 18px;" />
+          <span>Send a copy to Don't Trash St. Albert (optional)</span>
+        </label>
+        <p id="campaignCopyHelp" style="margin:2px 0 0 26px; font-size:13px; line-height:1.5; color:#475569; overflow-wrap:anywhere;">If selected, donttrashstalbert@gmail.com will be added as BCC and will receive your letter, name, and email address when you send it.</p>
       </div>
 
       <div class="button-row" style="margin-top:12px; display:flex; flex-direction:column; gap:8px;">
@@ -402,6 +440,7 @@
     var subjectField = document.getElementById("subjectField");
     var nameField = document.getElementById("nameField");
     var signatureLine = document.getElementById("signatureLine");
+    var copyCampaignField = document.getElementById("copyCampaignField");
     var bccAddress = "donttrashstalbert@gmail.com";
 
     if (!mailtoBtn || !copyBtn || !letterEl || !toField || !subjectField) return;
@@ -426,10 +465,10 @@
       var subject = (subjectField.value || "").trim() || "Construction waste is still trashing our wetlands: please hold builders accountable";
       var body = getBody();
 
-      // Do NOT encode the recipient list; encode only subject/body
+      // Encode query values, leaving the recipient list unchanged. BCC is opt-in.
       return "mailto:" + to +
-        "?bcc=" + encodeURIComponent(bccAddress) +
-        "&subject=" + encodeURIComponent(subject) +
+        "?subject=" + encodeURIComponent(subject) +
+        (copyCampaignField && copyCampaignField.checked ? "&bcc=" + encodeURIComponent(bccAddress) : "") +
         "&body=" + encodeURIComponent(body);
     }
 
@@ -453,6 +492,7 @@
     subjectField.addEventListener("input", refreshHref);
     letterEl.addEventListener("input", refreshHref);
     if (nameField) nameField.addEventListener("input", updateSignature);
+    if (copyCampaignField) copyCampaignField.addEventListener("change", refreshHref);
 
     // On click, update once more and let the browser follow the mailto link naturally
     mailtoBtn.addEventListener("click", function () {
