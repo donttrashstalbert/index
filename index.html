@@ -378,7 +378,7 @@
         <div style="margin-bottom:6px;">
           <div style="font-size:14px; color:#374151;">Subject</div>
           <div style="display:flex; gap:8px; align-items:center;">
-            <input id="subjectField" class="mailto-input" type="text" value="Construction waste is still trashing our wetlands: please hold builders accountable" style="flex:1;" />
+            <input id="subjectField" class="mailto-input" type="text" value="Construction waste is still trashing our wetlands: please hold developers accountable" style="flex:1;" />
             <button type="button" class="copy-icon-btn" data-copy-target="subjectField" aria-label="Copy subject">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
             </button>
@@ -393,8 +393,7 @@
         <p>Dear Mayor and Councillors,</p>
         <p>I’m writing because construction waste is still ending up in our wetlands, ponds, forests, and neighbourhoods. This is not acceptable.</p>
         <p>It also shouldn’t be the taxpayers’ problem to fix. It isn’t right that public works crews spend days hauling garbage out of our ponds, and that enforcement staff spend weeks chasing builders, to clean up what is a private mess. If a company profits from building here, it can clean up after itself.</p>
-        <p>Please put real accountability in place: expect developers to be proactive and hold their own builders to a clean site, and have the City collect security up front, a strong agreement it can actually draw on, so that when a site is a mess we can clean it up right away instead of waiting weeks. Our parks are not job-site dumpsters. A good neighbour cleans up their own mess.</p>
-        <p>Please keep pushing until this is actually resolved.</p>
+        <p>Please put real accountability in place: expect developers to be proactive and hold their own builders to a clean site, and have the City collect security up front, with a strong agreement it can actually draw on, so that when a site is a mess we can clean it up right away instead of waiting weeks. Our parks are not job-site dumpsters. A good neighbour cleans up their own mess.</p>
         <p>Thank you,</p>
         <p id="signatureLine">[Your name]</p>
       </div>
@@ -462,7 +461,7 @@
 
     function buildMailtoHref() {
       var to = normalizeTo(toField.value) || defaultTo;
-      var subject = (subjectField.value || "").trim() || "Construction waste is still trashing our wetlands: please hold builders accountable";
+      var subject = (subjectField.value || "").trim() || "Construction waste is still trashing our wetlands: please hold developers accountable";
       var body = getBody();
 
       // Encode query values, leaving the recipient list unchanged. BCC is opt-in.
